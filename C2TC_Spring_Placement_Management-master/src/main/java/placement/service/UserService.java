@@ -1,7 +1,7 @@
-package com.tnsif.placement.service;
+package placement.service;
 
-import com.tnsif.placement.entity.User;
-import com.tnsif.placement.repository.UserRepository;
+import placement.entity.User;
+import placement.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -24,8 +24,9 @@ public class UserService {
     public List<User> getAllUsers() {
         return userRepository.findAll();
     }
-    
+
     public void deleteUser(Long id) {
         userRepository.deleteById(id);
     }
 }
+
